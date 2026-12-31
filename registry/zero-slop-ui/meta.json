@@ -1,0 +1,11 @@
+{
+  "id": "zero-slop-ui",
+  "title": "Zero-Slop UI",
+  "category": "frontend",
+  "pack": "quality",
+  "tags": ["frontend", "ui", "css", "accessibility"],
+  "agents": ["claude", "codex", "antigravity", "cursor"],
+  "version": "0.1.0",
+  "author": "amu815",
+  "summary": "Intentional frontend UI craft and WCAG accessibility check for tokens, keyboard focus, contrast, and layout."
+}

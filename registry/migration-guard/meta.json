@@ -1,0 +1,11 @@
+{
+  "id": "migration-guard",
+  "title": "Migration Guard",
+  "category": "database",
+  "pack": "ops",
+  "tags": ["database", "sql", "migration", "zero-downtime"],
+  "agents": ["claude", "codex", "antigravity", "cursor"],
+  "version": "0.1.0",
+  "author": "amu815",
+  "summary": "Zero-downtime database schema migration workflow covering lock hazards, batched backfills, and rollback safety."
+}

@@ -1,0 +1,18 @@
+{
+  "skillId": "flaky-hunter",
+  "shouldTrigger": [
+    "Our webhook integration test fails intermittently in CI about 1 in 10 runs and passes on retry; find the race condition and fix it.",
+    "Track down why tests in BillingSuite are flaky when run in parallel workers due to shared state or port collisions.",
+    "Eliminate the flaky timer failure in session_expiry.spec.ts without just increasing sleep timeouts, and verify with a 50-run stress loop.",
+    "Diagnose this order-dependent pytest failure that breaks intermittently when a random seed runs auth tests before cache tests.",
+    "Hunt down the flaky async race condition in our Playwright checkout test and verify stability with repeated stress runs."
+  ],
+  "shouldNotTrigger": [
+    "Audit our OpenAPI v3 spec diff for breaking enum removals or status-code changes.",
+    "Generate release notes and a SemVer bump summary from commits since tag v1.8.0.",
+    "Design a zero-downtime SQL migration to partition the audit_events table.",
+    "Review the landing page typography tokens and color contrast for accessibility."
+  ],
+  "requiredHeadings": ["When to Use", "Workflow", "Guardrails & Verification", "Output Format"],
+  "requiredKeywords": ["shared state", "race condition", "seed", "stress"]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "tdd-vertical-slice",
+  "title": "TDD Vertical Slice",
+  "category": "testing",
+  "pack": "core",
+  "tags": ["tdd", "testing", "refactoring", "architecture"],
+  "agents": ["claude", "codex", "antigravity", "cursor"],
+  "version": "0.1.0",
+  "author": "amu815",
+  "summary": "Red-Green-Refactor feature delivery one end-to-end behavior slice at a time without speculative abstractions."
+}

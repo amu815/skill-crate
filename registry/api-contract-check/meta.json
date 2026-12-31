@@ -1,0 +1,11 @@
+{
+  "id": "api-contract-check",
+  "title": "API Contract Check",
+  "category": "architecture",
+  "pack": "quality",
+  "tags": ["api", "openapi", "rest", "backwards-compatibility"],
+  "agents": ["claude", "codex", "antigravity", "cursor"],
+  "version": "0.1.0",
+  "author": "amu815",
+  "summary": "Audit REST, OpenAPI, GraphQL, and SDK changes for breaking wire compatibility, status codes, and versioning."
+}

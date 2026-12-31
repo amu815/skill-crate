@@ -1,0 +1,11 @@
+{
+  "id": "sql-query-tuning",
+  "title": "SQL Query Tuning",
+  "category": "database",
+  "pack": "quality",
+  "tags": ["sql", "postgres", "indexes", "query-plan"],
+  "agents": ["claude", "codex", "antigravity", "cursor"],
+  "version": "0.1.0",
+  "author": "amu815",
+  "summary": "Tune slow SQL queries with EXPLAIN ANALYZE plan inspection, composite index design, and keyset pagination."
+}

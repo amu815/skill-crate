@@ -1,0 +1,18 @@
+{
+  "skillId": "tdd-vertical-slice",
+  "shouldTrigger": [
+    "Implement coupon redemption using strict Red-Green-Refactor TDD one vertical slice at a time.",
+    "Build the rate-limiter middleware test-first: start with one failing behavior test, write minimal passing code, then refactor under green.",
+    "Add team invitation expiry rules via TDD vertical slices without creating speculative abstractions upfront.",
+    "Implement the new CSV invoice parser with TDD Red-Green-Refactor vertical slices covering happy path, malformed rows, and rounding.",
+    "Refactor and extend our refund eligibility architecture test-first using vertical slices and minimal passing code."
+  ],
+  "shouldNotTrigger": [
+    "Write a blameless SRE postmortem for the 42-minute Redis failover incident.",
+    "Inspect EXPLAIN ANALYZE buffers on our slow Postgres dashboard query and tune the indexes.",
+    "Audit npm major upgrades for Next.js and React in package.json and review lockfile changes.",
+    "Generate a factual CHANGELOG.md entry for v3.1.0 from merged pull requests."
+  ],
+  "requiredHeadings": ["When to Use", "Workflow", "Guardrails & Verification", "Output Format"],
+  "requiredKeywords": ["Red", "Green", "Refactor", "vertical slice"]
+}

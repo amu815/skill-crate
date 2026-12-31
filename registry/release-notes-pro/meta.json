@@ -1,0 +1,11 @@
+{
+  "id": "release-notes-pro",
+  "title": "Release Notes Pro",
+  "category": "ops",
+  "pack": "core",
+  "tags": ["release", "changelog", "semver", "git"],
+  "agents": ["claude", "codex", "antigravity", "cursor"],
+  "version": "0.1.0",
+  "author": "amu815",
+  "summary": "Generate factual SemVer changelogs and upgrade guides strictly grounded in git commits and merged PRs."
+}

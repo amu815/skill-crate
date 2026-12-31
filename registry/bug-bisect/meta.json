@@ -1,0 +1,11 @@
+{
+  "id": "bug-bisect",
+  "title": "Bug Bisect",
+  "category": "testing",
+  "pack": "core",
+  "tags": ["debugging", "root-cause", "git-bisect", "regression"],
+  "agents": ["claude", "codex", "antigravity", "cursor"],
+  "version": "0.1.0",
+  "author": "amu815",
+  "summary": "Repro-first root-cause debugging using deterministic reproduction, git bisect narrowing, and regression tests."
+}

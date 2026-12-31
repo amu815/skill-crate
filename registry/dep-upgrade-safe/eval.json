@@ -1,0 +1,18 @@
+{
+  "skillId": "dep-upgrade-safe",
+  "shouldTrigger": [
+    "Upgrade Zod from v3 to v4 across our TypeScript monorepo: audit breaking changes, run codemods, inspect the pnpm-lock.yaml diff, and verify build + smoke tests.",
+    "Resolve the high-severity CVE advisory in our npm dependency tree without using --legacy-peer-deps and verify no duplicate majors crept into the lockfile.",
+    "Safely bump FastAPI and Pydantic across major versions, migrate deprecated validators, and run full typecheck, pytest, and server boot smoke checks.",
+    "Upgrade Next.js and React one staged step at a time, reviewing upstream migration guides and lockfile lifecycle scripts before testing.",
+    "Audit and upgrade our outdated Cargo.lock dependencies for security advisories while keeping MSRV and integration tests green."
+  ],
+  "shouldNotTrigger": [
+    "Write a blameless SRE postmortem with UTC timeline and action items for the database outage.",
+    "Tune this slow SQL reporting query with EXPLAIN ANALYZE and replace OFFSET with keyset pagination.",
+    "Audit our modal component for WCAG AA color contrast and keyboard focus trapping.",
+    "Implement the recurring subscription proration rule using Red-Green-Refactor TDD vertical slices."
+  ],
+  "requiredHeadings": ["When to Use", "Workflow", "Guardrails & Verification", "Output Format"],
+  "requiredKeywords": ["lockfile", "codemod", "breaking changes", "smoke"]
+}

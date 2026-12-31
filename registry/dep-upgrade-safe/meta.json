@@ -1,0 +1,11 @@
+{
+  "id": "dep-upgrade-safe",
+  "title": "Dep Upgrade Safe",
+  "category": "ops",
+  "pack": "ops",
+  "tags": ["dependencies", "upgrade", "npm", "security"],
+  "agents": ["claude", "codex", "antigravity", "cursor"],
+  "version": "0.1.0",
+  "author": "amu815",
+  "summary": "Staged major dependency and CVE upgrade workflow with changelog audits, lockfile diffs, and smoke checks."
+}

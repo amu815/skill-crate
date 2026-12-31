@@ -1,0 +1,18 @@
+{
+  "skillId": "release-notes-pro",
+  "shouldTrigger": [
+    "Generate CHANGELOG.md entries and GitHub release notes from git log v1.4.0..HEAD, and tell me whether this needs a minor or major SemVer bump.",
+    "Draft factual release notes for v2.0.0 covering Breaking Changes, Added, Fixed, and concrete Upgrade Steps without marketing fluff.",
+    "Summarize merged PRs since tag v0.9.2 into a clean developer changelog and flag any hidden config or CLI breaking changes.",
+    "Prepare our v3.2.0 release notes strictly from git commits and write migration instructions for the renamed webhook env vars.",
+    "Audit commits between v4.1.0 and main to recommend the right SemVer version and produce a technical changelog."
+  ],
+  "shouldNotTrigger": [
+    "Stabilize this intermittent Playwright test failure caused by unawaited network requests.",
+    "Tune our slow Postgres analytics query using EXPLAIN ANALYZE and keyset pagination.",
+    "Build the shopping cart discount engine test-first using Red-Green-Refactor vertical slices.",
+    "Audit our CSS color tokens, WCAG contrast ratios, and keyboard tab navigation."
+  ],
+  "requiredHeadings": ["When to Use", "Workflow", "Guardrails & Verification", "Output Format"],
+  "requiredKeywords": ["SemVer", "Breaking Changes", "Upgrade Steps", "git log"]
+}

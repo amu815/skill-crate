@@ -1,0 +1,18 @@
+{
+  "skillId": "migration-guard",
+  "shouldTrigger": [
+    "Review this SQL migration on a 60M-row orders table for table lock hazards and rewrite it for zero-downtime rollout.",
+    "Plan an expand-and-contract database migration to rename user_email to primary_email without breaking running app pods.",
+    "Add a new non-null column, foreign key constraint, and index in Postgres safely using CONCURRENTLY and batched backfills.",
+    "Check whether our upcoming ALTER TABLE schema migration could block live traffic and add lock_timeout and rollback guards.",
+    "Split this destructive DDL migration and data backfill into safe deploy phases with rollback steps."
+  ],
+  "shouldNotTrigger": [
+    "Use git bisect to track down which commit broke CSV export parsing yesterday.",
+    "Write a blameless incident postmortem with a UTC timeline for last night's CDN outage.",
+    "Audit our React dashboard components for responsive breakpoints and keyboard focus states.",
+    "Upgrade TypeScript and ESLint across major versions and clean up lockfile diffs."
+  ],
+  "requiredHeadings": ["When to Use", "Workflow", "Guardrails & Verification", "Output Format"],
+  "requiredKeywords": ["expand-and-contract", "CONCURRENTLY", "lock_timeout", "backfill"]
+}

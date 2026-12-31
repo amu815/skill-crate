@@ -1,0 +1,64 @@
+{
+  "name": "skill-crate",
+  "version": "0.1.0",
+  "description": "Curated, security-audited, token-budgeted engineering SKILL.md library and zero-dependency CLI installer, linter, deterministic trigger evaluator, and MCP server for Claude Code, OpenAI Codex, Antigravity, and Cursor.",
+  "keywords": [
+    "agent-skills",
+    "skill-md",
+    "claude-code",
+    "codex",
+    "cursor",
+    "antigravity",
+    "ai-agents",
+    "mcp",
+    "linter",
+    "evals",
+    "cli",
+    "devtools"
+  ],
+  "homepage": "https://github.com/amu815/skill-crate#readme",
+  "bugs": {
+    "url": "https://github.com/amu815/skill-crate/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amu815/skill-crate.git"
+  },
+  "license": "MIT",
+  "author": "amu815",
+  "type": "module",
+  "bin": {
+    "skill-crate": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "!dist/test",
+    "!dist/test/**",
+    "registry",
+    "README.md",
+    "README.ja.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"import('fs').then(fs => fs.chmodSync('dist/cli.js', 0o755))\"",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "validate-registry": "npm run build && node dist/cli.js lint && node dist/cli.js eval --strict",
+    "clean": "node -e \"import('fs').then(fs => fs.rmSync('dist', { recursive: true, force: true }))\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

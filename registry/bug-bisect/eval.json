@@ -1,0 +1,18 @@
+{
+  "skillId": "bug-bisect",
+  "shouldTrigger": [
+    "PDF tax totals started rounding down by one cent sometime after v1.9.0; write a minimal repro, run git bisect to find the offending commit, and add a regression test.",
+    "Debug this crash when importing UTF-8 CSV files with escaped quotes: reproduce it first, isolate the root cause, and fix it cleanly.",
+    "Find the exact commit that broke OAuth callback state validation using git bisect run and patch the root cause instead of masking the error.",
+    "Investigate why nested webhook retries duplicate ledger entries: create a deterministic reproduction and trace the root cause.",
+    "Track down this regression in multi-tenant search filtering, isolate the broken invariant, and lock in a permanent regression test."
+  ],
+  "shouldNotTrigger": [
+    "Plan a zero-downtime Postgres ALTER TABLE migration with lock_timeout and batched backfills.",
+    "Audit our public REST OpenAPI schema changes for backwards-compatibility breaks before v2 release.",
+    "Redesign our modal dialog spacing tokens, contrast ratios, and focus-visible styles.",
+    "Draft factual release notes and SemVer upgrade instructions from merged PRs."
+  ],
+  "requiredHeadings": ["When to Use", "Workflow", "Guardrails & Verification", "Output Format"],
+  "requiredKeywords": ["reproduction", "git bisect", "root cause", "regression test"]
+}

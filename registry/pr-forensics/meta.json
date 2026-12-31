@@ -1,0 +1,11 @@
+{
+  "id": "pr-forensics",
+  "title": "PR Forensics",
+  "category": "review",
+  "pack": "core",
+  "tags": ["code-review", "pull-request", "git", "risk"],
+  "agents": ["claude", "codex", "antigravity", "cursor"],
+  "version": "0.1.0",
+  "author": "amu815",
+  "summary": "High-signal pull request and diff review focused on blast radius, regressions, and concrete file:line evidence."
+}

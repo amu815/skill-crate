@@ -1,0 +1,11 @@
+{
+  "id": "flaky-hunter",
+  "title": "Flaky Hunter",
+  "category": "testing",
+  "pack": "quality",
+  "tags": ["testing", "flaky", "concurrency", "debugging"],
+  "agents": ["claude", "codex", "antigravity", "cursor"],
+  "version": "0.1.0",
+  "author": "amu815",
+  "summary": "Isolate and eliminate intermittent test failures from race conditions, shared state, timers, and port collisions."
+}

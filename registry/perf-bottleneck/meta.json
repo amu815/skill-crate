@@ -1,0 +1,11 @@
+{
+  "id": "perf-bottleneck",
+  "title": "Perf Bottleneck",
+  "category": "architecture",
+  "pack": "quality",
+  "tags": ["performance", "profiling", "latency", "memory"],
+  "agents": ["claude", "codex", "antigravity", "cursor"],
+  "version": "0.1.0",
+  "author": "amu815",
+  "summary": "Measure-first latency and memory optimization backed by baseline benchmarks, flamegraphs, and p95 proof."
+}

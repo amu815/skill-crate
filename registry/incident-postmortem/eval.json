@@ -1,0 +1,18 @@
+{
+  "skillId": "incident-postmortem",
+  "shouldTrigger": [
+    "Write a blameless SRE incident postmortem from these pager logs and metrics for today's 38-minute checkout 503 outage, including a UTC timeline and owned action items.",
+    "Turn our raw Slack incident channel transcript and Grafana timestamps into a technical outage retrospective covering TTD, TTM, customer impact, and systemic contributing factors.",
+    "Draft a blameless postmortem for the Redis connection-pool exhaustion incident without blaming the on-call engineer who ran the config deploy.",
+    "Review this draft incident report to replace vague 'human error' conclusions with systemic contributing factors and concrete Prevent/Detect/Mitigate tasks.",
+    "Produce a post-incident review for yesterday's webhook delivery delay breach with quantified SLO burn, UTC timeline, detection gaps, and due-dated remediation items."
+  ],
+  "shouldNotTrigger": [
+    "Design a composite Postgres index and keyset pagination query using EXPLAIN ANALYZE.",
+    "Audit our React table component for WCAG contrast, semantic markup, and focus-visible rings.",
+    "Upgrade ESLint and TypeScript across major versions and review lockfile changes.",
+    "Implement the password-reset token service test-first via Red-Green-Refactor vertical slices."
+  ],
+  "requiredHeadings": ["When to Use", "Workflow", "Guardrails & Verification", "Output Format"],
+  "requiredKeywords": ["UTC", "blameless", "contributing factors", "action items"]
+}

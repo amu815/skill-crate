@@ -1,0 +1,11 @@
+{
+  "id": "incident-postmortem",
+  "title": "Incident Postmortem",
+  "category": "ops",
+  "pack": "ops",
+  "tags": ["incident", "postmortem", "sre", "reliability"],
+  "agents": ["claude", "codex", "antigravity", "cursor"],
+  "version": "0.1.0",
+  "author": "amu815",
+  "summary": "Write blameless SRE postmortems with UTC timelines, quantified impact, systemic causes, and owned action items."
+}

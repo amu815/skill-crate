@@ -1,0 +1,18 @@
+{
+  "skillId": "pr-forensics",
+  "shouldTrigger": [
+    "Review this pull request diff against main and flag any auth regressions, swallowed errors, or breaking caller changes with file:line citations.",
+    "Audit my branch git diff before merge to assess blast radius and check whether any test coverage was dropped.",
+    "Do a high-signal code review on PR #142 focusing on runtime risk, state mutations, and error handling rather than style nits.",
+    "Inspect the staged git diff on the checkout service and tell me if anything should block merge.",
+    "Check this pull request for silent catch blocks, missing tenant permission checks, and untested edge branches."
+  ],
+  "shouldNotTrigger": [
+    "Write a zero-downtime Postgres migration to add a nullable status column and backfill existing rows.",
+    "Tune this slow reporting query using EXPLAIN ANALYZE and propose a composite index.",
+    "Draft SemVer release notes and a changelog entry for v2.4.0 from the latest git tags.",
+    "Fix the WCAG contrast ratio and keyboard focus ring on our settings modal buttons."
+  ],
+  "requiredHeadings": ["When to Use", "Workflow", "Guardrails & Verification", "Output Format"],
+  "requiredKeywords": ["blast radius", "git diff", "file:line", "merge"]
+}

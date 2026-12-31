@@ -1,0 +1,18 @@
+{
+  "skillId": "perf-bottleneck",
+  "shouldTrigger": [
+    "Our /api/feed endpoint p95 latency jumped to 1.4s under load; capture a baseline benchmark, profile for N+1 queries or CPU hot spots, and prove the speedup.",
+    "Profile heap allocations and CPU flamegraphs on the CSV ingestion worker to eliminate GC spikes and cut memory usage.",
+    "Measure and optimize the graph layout calculation loop with before-and-after p50/p95 benchmark numbers.",
+    "Diagnose why worker RSS memory climbs linearly over 2 hours and fix the retention bottleneck with measured heap snapshots.",
+    "Benchmark our JSON serializer pipeline, find the top flamegraph bottleneck, and optimize throughput without regressing p99 tail latency."
+  ],
+  "shouldNotTrigger": [
+    "Draft SemVer release notes and upgrade instructions from git commits between v1.2.0 and v2.0.0.",
+    "Write a blameless incident postmortem with UTC timeline for yesterday's auth outage.",
+    "Audit button focus-visible styles, WCAG contrast, and spacing tokens on the checkout form.",
+    "Safely upgrade Vite and Vitest to their latest major versions and verify the lockfile diff."
+  ],
+  "requiredHeadings": ["When to Use", "Workflow", "Guardrails & Verification", "Output Format"],
+  "requiredKeywords": ["baseline", "flamegraph", "p95", "N+1"]
+}

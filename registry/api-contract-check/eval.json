@@ -1,0 +1,18 @@
+{
+  "skillId": "api-contract-check",
+  "shouldTrigger": [
+    "Audit our OpenAPI spec diff on /v1/invoices for backwards-incompatible field removals, newly nullable fields, or status-code shifts.",
+    "Check if adding a new payment_status enum variant and changing cursor pagination keys breaks existing mobile REST API clients.",
+    "Review these GraphQL schema and TypeScript SDK export changes for breaking API contract regressions before publishing a minor release.",
+    "Verify REST API backwards-compatibility and wire contract safety on our JSON payload refactor so downstream SDK integrations do not break.",
+    "Compare our public TypeScript SDK exports and OpenAPI error envelopes against v2.3.0 to check whether field changes require a major version bump."
+  ],
+  "shouldNotTrigger": [
+    "Hunt down why our Cypress login spec fails 15% of the time in parallel CI runs.",
+    "Profile CPU flamegraphs and heap allocations on the image-resize worker to cut p95 latency.",
+    "Write an SRE incident postmortem with UTC timeline and owned action items for today's DNS outage.",
+    "Optimize this slow Postgres JOIN using EXPLAIN ANALYZE and a covering composite index."
+  ],
+  "requiredHeadings": ["When to Use", "Workflow", "Guardrails & Verification", "Output Format"],
+  "requiredKeywords": ["backwards-compatible", "OpenAPI", "enum", "pagination"]
+}

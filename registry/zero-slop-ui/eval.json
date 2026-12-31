@@ -1,0 +1,18 @@
+{
+  "skillId": "zero-slop-ui",
+  "shouldTrigger": [
+    "Audit our billing settings frontend UI and CSS for WCAG contrast ratios, keyboard focus-visible rings, and coherent spacing tokens.",
+    "Clean up this AI-generated dashboard UI layout: strip generic purple gradients and nested cards, fix typography hierarchy, and verify 320px responsive reflow.",
+    "Build an accessible CSS filter drawer component with semantic HTML, keyboard focus restoration, loading/empty/error states, and prefers-reduced-motion support.",
+    "Review our signup form frontend UI and CSS for accessibility labels, WCAG contrast on muted text, responsive mobile touch targets, and focus states.",
+    "Refactor scattered hardcoded hex colors and margins into clean CSS spacing and typography tokens with visible keyboard focus states."
+  ],
+  "shouldNotTrigger": [
+    "Run git bisect to find which commit broke HMAC webhook signature verification.",
+    "Plan an expand-and-contract SQL migration with CREATE INDEX CONCURRENTLY and lock_timeout.",
+    "Write a blameless SRE postmortem with UTC timeline for the payment gateway outage.",
+    "Inspect EXPLAIN ANALYZE buffers on our Postgres ledger query to eliminate sequential scans."
+  ],
+  "requiredHeadings": ["When to Use", "Workflow", "Guardrails & Verification", "Output Format"],
+  "requiredKeywords": ["contrast", "focus-visible", "tokens", "responsive"]
+}

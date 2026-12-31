@@ -1,0 +1,18 @@
+{
+  "skillId": "sql-query-tuning",
+  "shouldTrigger": [
+    "Analyze this Postgres EXPLAIN (ANALYZE, BUFFERS) plan where a multi-tenant events query falls back to Seq Scan and disk Sort, and design the right composite index.",
+    "Rewrite our slow OFFSET 50000 LIMIT 50 audit-log SQL query to use deterministic keyset pagination and an Index Only Scan.",
+    "Fix this non-sargable WHERE DATE(created_at) = $1 and LOWER(email) = $2 query so Postgres uses high-selectivity B-tree indexes.",
+    "Diagnose why the Postgres planner estimates 12 rows but scans 480,000 actual rows on this correlated status + org_id filter.",
+    "Tune our slow reporting JOIN query by inspecting shared buffer reads, pruning redundant indexes, and ordering composite index columns for equality + ORDER BY + range."
+  ],
+  "shouldNotTrigger": [
+    "Draft SemVer release notes and upgrade steps from git log v2.1.0..v2.2.0.",
+    "Write a blameless SRE postmortem with UTC timeline for today's API gateway outage.",
+    "Audit our mobile nav drawer CSS for WCAG contrast ratios and focus-visible keyboard states.",
+    "Eliminate intermittent race-condition flakes in our Jest timer test suite with a 50-run stress loop."
+  ],
+  "requiredHeadings": ["When to Use", "Workflow", "Guardrails & Verification", "Output Format"],
+  "requiredKeywords": ["EXPLAIN", "composite index", "selectivity", "keyset"]
+}

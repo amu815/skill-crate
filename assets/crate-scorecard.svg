@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="400" viewBox="0 0 860 400" role="img" aria-label="skill-crate evaluation scorecard">
+  <rect x="0" y="0" width="860" height="400" rx="14" fill="#0b0f19" />
+  <rect x="1" y="1" width="858" height="398" rx="13" fill="none" stroke="#1e293b" stroke-width="2" />
+  <text x="28" y="32" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" font-weight="700">skill-crate — Security &amp; Trigger Eval Scorecard</text>
+  <rect x="664" y="14" width="168" height="26" rx="13" fill="#064e3b" stroke="#10b981" stroke-width="1" />
+  <text x="748" y="31" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" text-anchor="middle">ALL CHECKS PASSED</text>
+  <rect x="28" y="50" width="192" height="62" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1" />
+  <text x="42" y="69" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">SKILLS AUDITED</text>
+  <text x="42" y="98" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">12 / 12</text>
+  <rect x="232" y="50" width="192" height="62" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1" />
+  <text x="246" y="69" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">AVG TOKENS</text>
+  <text x="246" y="98" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">610 tok</text>
+  <rect x="436" y="50" width="192" height="62" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1" />
+  <text x="450" y="69" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">SECURITY AUDIT</text>
+  <text x="450" y="98" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">100% PASS</text>
+  <rect x="640" y="50" width="192" height="62" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1" />
+  <text x="654" y="69" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">MEAN TRIGGER F1</text>
+  <text x="654" y="98" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">100.0%</text>
+  <rect x="28" y="122" width="804" height="248" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+  <text x="44" y="141" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">SKILL</text>
+  <text x="264" y="141" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PACK</text>
+  <text x="344" y="141" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">TOKENS</text>
+  <text x="434" y="141" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">TRIGGER F1</text>
+  <text x="636" y="141" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">F1</text>
+  <text x="700" y="141" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">SCORE</text>
+  <text x="764" y="141" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">SECURITY</text>
+  <line x1="40" y1="149" x2="820" y2="149" stroke="#1e293b" stroke-width="1" />
+  <text x="44" y="165" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">api-contract-check</text>
+  <text x="264" y="165" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">quality</text>
+  <text x="344" y="165" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">593t</text>
+  <rect x="434" y="158" width="184" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="434" y="158" width="184" height="7" rx="3.5" fill="#10b981" />
+  <text x="636" y="165" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">100.0%</text>
+  <text x="700" y="165" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">100/100</text>
+  <text x="764" y="165" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PASS</text>
+  <text x="44" y="182" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">bug-bisect</text>
+  <text x="264" y="182" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">core</text>
+  <text x="344" y="182" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">582t</text>
+  <rect x="434" y="175" width="184" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="434" y="175" width="184" height="7" rx="3.5" fill="#10b981" />
+  <text x="636" y="182" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">100.0%</text>
+  <text x="700" y="182" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">100/100</text>
+  <text x="764" y="182" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PASS</text>
+  <text x="44" y="199" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">dep-upgrade-safe</text>
+  <text x="264" y="199" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">ops</text>
+  <text x="344" y="199" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">601t</text>
+  <rect x="434" y="192" width="184" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="434" y="192" width="184" height="7" rx="3.5" fill="#10b981" />
+  <text x="636" y="199" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">100.0%</text>
+  <text x="700" y="199" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">100/100</text>
+  <text x="764" y="199" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PASS</text>
+  <text x="44" y="216" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">flaky-hunter</text>
+  <text x="264" y="216" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">quality</text>
+  <text x="344" y="216" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">625t</text>
+  <rect x="434" y="209" width="184" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="434" y="209" width="184" height="7" rx="3.5" fill="#10b981" />
+  <text x="636" y="216" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">100.0%</text>
+  <text x="700" y="216" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">100/100</text>
+  <text x="764" y="216" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PASS</text>
+  <text x="44" y="233" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">incident-postmortem</text>
+  <text x="264" y="233" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">ops</text>
+  <text x="344" y="233" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">601t</text>
+  <rect x="434" y="226" width="184" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="434" y="226" width="184" height="7" rx="3.5" fill="#10b981" />
+  <text x="636" y="233" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">100.0%</text>
+  <text x="700" y="233" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">100/100</text>
+  <text x="764" y="233" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PASS</text>
+  <text x="44" y="250" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">migration-guard</text>
+  <text x="264" y="250" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">ops</text>
+  <text x="344" y="250" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">595t</text>
+  <rect x="434" y="243" width="184" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="434" y="243" width="184" height="7" rx="3.5" fill="#10b981" />
+  <text x="636" y="250" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">100.0%</text>
+  <text x="700" y="250" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">100/100</text>
+  <text x="764" y="250" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PASS</text>
+  <text x="44" y="267" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">perf-bottleneck</text>
+  <text x="264" y="267" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">quality</text>
+  <text x="344" y="267" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">660t</text>
+  <rect x="434" y="260" width="184" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="434" y="260" width="184" height="7" rx="3.5" fill="#10b981" />
+  <text x="636" y="267" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">100.0%</text>
+  <text x="700" y="267" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">100/100</text>
+  <text x="764" y="267" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PASS</text>
+  <text x="44" y="284" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">pr-forensics</text>
+  <text x="264" y="284" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">core</text>
+  <text x="344" y="284" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">581t</text>
+  <rect x="434" y="277" width="184" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="434" y="277" width="184" height="7" rx="3.5" fill="#10b981" />
+  <text x="636" y="284" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">100.0%</text>
+  <text x="700" y="284" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">100/100</text>
+  <text x="764" y="284" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PASS</text>
+  <text x="44" y="301" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">release-notes-pro</text>
+  <text x="264" y="301" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">core</text>
+  <text x="344" y="301" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">629t</text>
+  <rect x="434" y="294" width="184" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="434" y="294" width="184" height="7" rx="3.5" fill="#10b981" />
+  <text x="636" y="301" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">100.0%</text>
+  <text x="700" y="301" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">100/100</text>
+  <text x="764" y="301" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PASS</text>
+  <text x="44" y="318" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">sql-query-tuning</text>
+  <text x="264" y="318" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">quality</text>
+  <text x="344" y="318" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">635t</text>
+  <rect x="434" y="311" width="184" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="434" y="311" width="184" height="7" rx="3.5" fill="#10b981" />
+  <text x="636" y="318" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">100.0%</text>
+  <text x="700" y="318" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">100/100</text>
+  <text x="764" y="318" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PASS</text>
+  <text x="44" y="335" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">tdd-vertical-slice</text>
+  <text x="264" y="335" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">core</text>
+  <text x="344" y="335" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">565t</text>
+  <rect x="434" y="328" width="184" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="434" y="328" width="184" height="7" rx="3.5" fill="#10b981" />
+  <text x="636" y="335" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">100.0%</text>
+  <text x="700" y="335" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">100/100</text>
+  <text x="764" y="335" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PASS</text>
+  <text x="44" y="352" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">zero-slop-ui</text>
+  <text x="264" y="352" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">quality</text>
+  <text x="344" y="352" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">649t</text>
+  <rect x="434" y="345" width="184" height="7" rx="3.5" fill="#1e293b" />
+  <rect x="434" y="345" width="184" height="7" rx="3.5" fill="#10b981" />
+  <text x="636" y="352" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">100.0%</text>
+  <text x="700" y="352" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">100/100</text>
+  <text x="764" y="352" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PASS</text>
+  <text x="28" y="387" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Offline security lint + deterministic BM25 cross-skill trigger evaluation</text>
+  <text x="832" y="387" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" text-anchor="end">skill-crate v0.1.0</text>
+</svg>
